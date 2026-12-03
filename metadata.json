@@ -1,0 +1,6 @@
+{
+  "name": "KleanCraft Mumbai",
+  "description": "Multi-role home & commercial cleaning operations platform for Mumbai — customer booking, admin dispatch, operations management, and field technician workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
